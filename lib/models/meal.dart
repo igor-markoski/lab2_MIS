@@ -1,4 +1,3 @@
-// Kratok model za jadenje (se koristi vo grid-ot so jadenja)
 class Meal {
   final String id;
   final String name;
